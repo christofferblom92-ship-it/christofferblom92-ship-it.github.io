@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "se.livetest.app",
+      "sha256_cert_fingerprints": [
+        "33:7E:D3:54:B3:E3:9C:73:13:F8:C9:E7:78:30:A1:6D:0C:C0:25:30:40:14:31:C9:52:E7:53:14:AC:60:E3:65"
+      ]
+    }
+  }
+]
